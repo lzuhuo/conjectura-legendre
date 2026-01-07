@@ -1,0 +1,12 @@
+# Ignorar pastas de resultados
+results_*/
+
+# Ignorar arquivos ZIP gerados
+*.zip
+
+# (opcional) ignorar arquivos temporários do Python
+__pycache__/
+*.pyc
+
+# (opcional) ignorar arquivos temporários do Node.js
+node_modules/
